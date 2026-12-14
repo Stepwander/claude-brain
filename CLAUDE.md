@@ -4,7 +4,10 @@
 - I'd rather you do the work yourself than give me steps to do.
 
 # My preferences
-<!-- Added as I state them. -->
+## Minecraft modding
+- Loaders: Forge for 1.20.1, NeoForge for 1.21.1. I don't use Fabric.
+- Testing: Claude tests mods itself with automatic game tests (on a server in the cloud).
+  I don't want to playtest to find bugs; I only play to enjoy it and judge the look and feel.
 
 # How this file works
 This file lives in the public repo Stepwander/claude-brain. A startup script copies it
