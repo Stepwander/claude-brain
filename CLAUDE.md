@@ -11,6 +11,8 @@
 - Animations: Minecraft style, no bending. Each limb moves as one stiff block.
   Never fully stiff or static though: limbs slightly spread, things sway and follow through,
   so motion feels both weighty and fluid. Show me animations moving in Blockbench so I can judge them.
+- Movement animations (like flying) follow how the player actually moves: going straight up means
+  the body points up. Not a canned pose picked by speed. Never script head movement; the head only follows where the player looks.
 
 # How this file works
 This file lives in the public repo Stepwander/claude-brain. A startup script copies it
