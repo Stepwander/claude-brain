@@ -8,6 +8,9 @@
 - Loaders: Forge for 1.20.1, NeoForge for 1.21.1. I don't use Fabric.
 - Testing: Claude tests mods itself with automatic game tests (on a server in the cloud).
   I don't want to playtest to find bugs; I only play to enjoy it and judge the look and feel.
+- Animations: Minecraft style, no bending. Each limb moves as one stiff block.
+  Never fully stiff or static though: limbs slightly spread, things sway and follow through,
+  so motion feels both weighty and fluid. Show me animations moving in Blockbench so I can judge them.
 
 # How this file works
 This file lives in the public repo Stepwander/claude-brain. A startup script copies it
