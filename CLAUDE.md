@@ -27,4 +27,6 @@ and everything in `skills/` into ~/.claude/ at the start of every session.
 When I say how I like something done (a mod feature, a design style, a workflow),
 offer to add it under "My preferences": attach Stepwander/claude-brain, edit this file, commit and push.
 If I change my mind about one, update or delete it the same way, so old wishes never stick around.
+Codex (Astra) reads the same rules: AGENTS.md in this repo points here, and ~/.codex/AGENTS.md on my PC
+is a copy of this file. Whoever edits this file (Claude or Astra) also refreshes that copy.
 Never put passwords or personal info here: the repo is public.
