@@ -14,6 +14,13 @@
 - Movement animations (like flying) follow how the player actually moves: going straight up means
   the body points up. Not a canned pose picked by speed. Never script head movement; the head only follows where the player looks.
 
+# Keeping knowledge current (applies to every agent: Claude, Astra, any other, in any environment)
+- Every .md file (this one, memory files, project notes, skills) is a live document, not a log.
+- When something changes or we move past it, edit or delete the old line in place. Never just add
+  the new fact next to the old one, and never keep outdated plans, wishes or facts "for history".
+- Before relying on a note, check it's still true; if it's stale, fix it right then.
+- Curate as you go: merge duplicates, remove dead ends, keep each file short and current.
+
 # How this file works
 This file lives in the public repo Stepwander/claude-brain. A startup script copies it
 and everything in `skills/` into ~/.claude/ at the start of every session.
